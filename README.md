@@ -1,48 +1,47 @@
-<h1 align="center"><b>Hi , I'm Hugo David </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<!--  -->
-<img align="right" width=300px alt="Unicorn" src="https://c.tenor.com/GN73MKBawZYAAAAi/busy-cute.gif" />
+# Hugo David Rosas Labra
 
-<img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***About me***
+**Software Engineering student | Applied AI Engineering**
 
-I am a computer engineering student, currently halfway through my degree. I am expanding my knowledge in both front-end and back-end development, I love to learn and build something new, productive, innovative and creative.
-- 🌱 I’m currently learning ...
-  - Nest.js
-  - Angular
-- 👯 I’m looking forward to collaborate on open source projects.6
-- ✔ Ask me about anything, I am happy to help<br>
-- Outside tech, ❤️I enjoy exercising, 🎮 playing videogames, 🎵 listening to music, and 📖 reading science books.
-- 👾 Additionally, I create content about programming/technology on my social media, so feel free to check out my profile!
-- 📫 Reach out to me at: <a href="mailto:hugodavidrosas1704@yahoo.com">hugodavidrosas1704@yahoo.com</a>
+[Portfolio](https://hugo-rosas-labra.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hugodavidrosaslabra) · [Versión en español](README.es.md)
 
-## My Skills Include
+I am a Software Engineering student at the Universidad Politécnica de Santa Rosa de Jáuregui (UPSRJ) in Querétaro, Mexico, currently in the 9th of 10 terms and graduating in 2027. My focus is applied AI engineering: retrieval-augmented generation, LLM evaluation and the backend systems that put these models into production.
 
-<h4> Languages </h4>
-<span> 
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
-  <img src= "https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white">
-  <img src= "https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white">
- 
+**Open to work:** internships and full-time software engineering roles.
 
+## Experience
 
-</span>
+**Software Engineering Intern, UNAM** (January to September 2026)
+Contributed to an aerospace platform, working with Arduino, Raspberry Pi and electronic circuits.
 
+## Featured projects
 
-<h4> Other Tools and Technologies </h4>
-<span>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white">
-  <img src="https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white">
-  <img src="https://img.shields.io/badge/Fedora-294172?style=for-the-badge&logo=fedora&logoColor=white">
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white">
+| Project | Description | Stack |
+| --- | --- | --- |
+| [DatasheetGPT](https://github.com/HugoDavidRS/datasheetgpt) | RAG over electronic component datasheets with hybrid search (BM25 and local embeddings) and answers cited by file and page. Runs on CPU at no cost. | Python |
+| [evalbench](https://github.com/HugoDavidRS/evalbench) | LLM evaluation bench: YAML test suites, metrics, statistical comparison between prompt versions, reproducible cassettes in CI and a web dashboard. | Python |
+| [stratakv](https://github.com/HugoDavidRS/stratakv) | LSM-tree key-value engine in C++20 with write-ahead log, compaction, Bloom filters and a redis-cli compatible server. | C++ |
+| [orderloop](https://github.com/HugoDavidRS/orderloop) | Order system built from three .NET 10 microservices: event-driven saga over RabbitMQ, outbox and inbox patterns, OpenTelemetry and Testcontainers. | C#, .NET |
+| [turnos-api](https://github.com/HugoDavidRS/turnos-api) | REST API for booking appointments without overlaps: PostgreSQL, JWT, Testcontainers, Docker and CI. | Java 21, Spring Boot |
 
+### Other work
 
+- [loglens](https://github.com/HugoDavidRS/loglens): Python CLI that analyzes access, application, JSON Lines and CSV logs, detects incidents and produces HTML reports.
+- [Accesa](https://github.com/HugoDavidRS/accesa): browser extension (Manifest V3) that audits page accessibility against 13 WCAG 2.2 rules.
+- [npm-radar](https://github.com/HugoDavidRS/npm-radar): Angular dashboard that compares npm packages with live registry data.
+- [retrolive](https://github.com/HugoDavidRS/retrolive): real-time retrospective board over WebSockets with Node, Fastify, React and SQLite.
+- [Scientific calculator for Android](https://github.com/HugoDavidRS/Proyecto_Zarate_P2): Kotlin and Jetpack Compose app with complex numbers, matrices, graphing, statistics and unit conversion; works offline.
 
-<h2>Github stats:</h2>
+## Open source
 
-[![](https://github-readme-stats.vercel.app/api?username=HugoDavidRS&show_icons=true&theme=tokyonight&hide_border=true&locale=en)](https://github.com/HugoDavidRS)
-[![](https://github-readme-streak-stats.herokuapp.com/?user=HugoDavidRS&theme=material-palenight)](https://github.com/HugoDavidRS)
+Contributing fixes to the composition layer of [Uno Platform](https://github.com/unoplatform/uno/pulls?q=is%3Apr+author%3AHugoDavidRS), the cross-platform .NET UI framework.
+
+## Technical skills
+
+- **Languages:** Python, Java, C++, C#, Kotlin, TypeScript, JavaScript
+- **Frameworks:** Angular, React, Spring Boot, .NET
+- **Databases:** PostgreSQL, MySQL
+- **Tooling:** Docker, GitHub Actions, Git
+
+## Languages
+
+Spanish (native), English (B1).
