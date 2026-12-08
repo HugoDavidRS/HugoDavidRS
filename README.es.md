@@ -1,47 +1,59 @@
-# Hugo David Rosas Labra
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=170&section=header&text=Hugo%20David%20Rosas%20Labra&fontColor=ffffff&fontSize=40&fontAlignY=38" width="100%" alt="Hugo David Rosas Labra" />
 
-**Estudiante de Ingeniería en Software | Ingeniería de IA aplicada**
+<h2 align="center">Hola, soy Hugo David <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32" alt="" /></h2>
 
-[Portafolio](https://hugo-rosas-labra.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hugodavidrosaslabra) · [English version](README.md)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Estudiante+de+Ingenier%C3%ADa+en+Software+%40+UPSRJ;Ingenier%C3%ADa+de+IA+aplicada;RAG+%C2%B7+evaluaci%C3%B3n+de+LLM+%C2%B7+backend;Disponible%3A+pr%C3%A1cticas+y+tiempo+completo" alt="" />
+</p>
 
-Estudio Ingeniería en Software en la Universidad Politécnica de Santa Rosa de Jáuregui (UPSRJ), en Querétaro, México. Curso el 9.º de 10 cuatrimestres y egreso en 2027. Mi enfoque es la ingeniería de IA aplicada: generación aumentada por recuperación (RAG), evaluación de modelos de lenguaje y los sistemas backend que los llevan a producción.
+<p align="center">
+  <a href="https://hugo-rosas-labra.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/hugodavidrosaslabra"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Open_to_work-2ea44f?style=for-the-badge" alt="Open to work" />
+</p>
 
-**Disponible:** prácticas profesionales y puestos de tiempo completo en ingeniería de software.
+<p align="center"><a href="README.md">English version</a></p>
 
-## Experiencia
+---
 
-**Practicante de Ingeniería de Software, UNAM** (enero a septiembre de 2026)
-Colaboré en una plataforma aeroespacial, con trabajo en Arduino, Raspberry Pi y circuitos electrónicos.
+<img align="right" width="260" src="https://c.tenor.com/GN73MKBawZYAAAAi/busy-cute.gif" alt="" />
 
-## Proyectos destacados
+### 👨‍💻 Sobre mí
 
-| Proyecto | Descripción | Tecnologías |
-| --- | --- | --- |
-| [DatasheetGPT](https://github.com/HugoDavidRS/datasheetgpt) | RAG con citas sobre hojas de datos de componentes electrónicos: búsqueda híbrida (BM25 y embeddings locales) y respuestas con archivo y página. Corre gratis en CPU. | Python |
-| [evalbench](https://github.com/HugoDavidRS/evalbench) | Banco de evaluación de LLM: suites en YAML, métricas, comparación estadística entre versiones de prompt, casetes reproducibles en CI y panel web. | Python |
-| [stratakv](https://github.com/HugoDavidRS/stratakv) | Motor clave-valor LSM en C++20 con WAL, compactación, filtros de Bloom y servidor compatible con redis-cli. | C++ |
-| [orderloop](https://github.com/HugoDavidRS/orderloop) | Sistema de pedidos con tres microservicios en .NET 10: saga por eventos en RabbitMQ, outbox e inbox, OpenTelemetry y Testcontainers. | C#, .NET |
-| [turnos-api](https://github.com/HugoDavidRS/turnos-api) | API REST para agendar citas sin empalmes: PostgreSQL, JWT, Testcontainers, Docker y CI. | Java 21, Spring Boot |
+- 🎓 Estudiante de Ingeniería en Software en la **UPSRJ** (Querétaro, México), 9.º de 10 cuatrimestres, egreso en **2027**.
+- 🤖 Enfocado en **ingeniería de IA aplicada**: RAG, evaluación de modelos de lenguaje y los backends que los llevan a producción.
+- 🛰️ Practicante de Ingeniería de Software en la **UNAM** (ene a sept 2026): plataforma aeroespacial con Arduino, Raspberry Pi y circuitos.
+- 🌎 Contribuyo con correcciones a **[Uno Platform](https://github.com/unoplatform/uno/pulls?q=is%3Apr+author%3AHugoDavidRS)**, el framework multiplataforma de UI para .NET.
+- 💼 **Disponible**: prácticas profesionales y tiempo completo.
+- 🗣️ Español (nativo), inglés (B1).
 
-### Otros proyectos
+<br clear="right" />
 
-- [loglens](https://github.com/HugoDavidRS/loglens): CLI en Python que analiza logs de acceso, de aplicación, JSON Lines y CSV, detecta incidentes y genera reportes HTML.
-- [Accesa](https://github.com/HugoDavidRS/accesa): extensión de navegador (Manifest V3) que audita la accesibilidad de una página con 13 reglas de WCAG 2.2.
-- [npm-radar](https://github.com/HugoDavidRS/npm-radar): tablero en Angular para comparar paquetes de npm con datos en vivo del registro.
-- [retrolive](https://github.com/HugoDavidRS/retrolive): tablero de retrospectivas en tiempo real con WebSockets, Node, Fastify, React y SQLite.
-- [Calculadora científica para Android](https://github.com/HugoDavidRS/Proyecto_Zarate_P2): app en Kotlin y Jetpack Compose con números complejos, matrices, graficadora, estadística y conversor de unidades; funciona sin internet.
+### 🚀 En qué trabajo
 
-## Código abierto
+[DatasheetGPT](https://github.com/HugoDavidRS/datasheetgpt) · [evalbench](https://github.com/HugoDavidRS/evalbench) · [stratakv](https://github.com/HugoDavidRS/stratakv) · [orderloop](https://github.com/HugoDavidRS/orderloop) · [turnos-api](https://github.com/HugoDavidRS/turnos-api) · [loglens](https://github.com/HugoDavidRS/loglens) · [Accesa](https://github.com/HugoDavidRS/accesa) · [npm-radar](https://github.com/HugoDavidRS/npm-radar) · [retrolive](https://github.com/HugoDavidRS/retrolive)
 
-Contribuyo con correcciones a la capa de composición de [Uno Platform](https://github.com/unoplatform/uno/pulls?q=is%3Apr+author%3AHugoDavidRS), el framework multiplataforma de UI para .NET.
+### 🛠️ Tecnologías
 
-## Habilidades técnicas
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,cs,kotlin,ts,js,angular,react,spring,dotnet,postgres,mysql,docker,githubactions,git,linux,arduino,raspberrypi&perline=10&theme=dark" alt="Python, Java, C++, C#, Kotlin, TypeScript, JavaScript, Angular, React, Spring, .NET, PostgreSQL, MySQL, Docker, GitHub Actions, Git, Linux, Arduino, Raspberry Pi" />
+</p>
 
-- **Lenguajes:** Python, Java, C++, C#, Kotlin, TypeScript, JavaScript
-- **Frameworks:** Angular, React, Spring Boot, .NET
-- **Bases de datos:** PostgreSQL, MySQL
-- **Herramientas:** Docker, GitHub Actions, Git
+### 📊 Estadísticas
 
-## Idiomas
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HugoDavidRS&theme=tokyonight" alt="" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HugoDavidRS&theme=tokyonight" alt="" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=HugoDavidRS&theme=tokyonight&hide_border=true" alt="" />
+</p>
 
-Español (nativo), inglés (B1).
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HugoDavidRS/HugoDavidRS/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/HugoDavidRS/HugoDavidRS/output/github-snake.svg" alt="Serpiente de contribuciones" />
+  </picture>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=100&section=footer" width="100%" alt="" />

@@ -1,47 +1,59 @@
-# Hugo David Rosas Labra
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=170&section=header&text=Hugo%20David%20Rosas%20Labra&fontColor=ffffff&fontSize=40&fontAlignY=38" width="100%" alt="Hugo David Rosas Labra" />
 
-**Software Engineering student | Applied AI Engineering**
+<h2 align="center">Hi, I'm Hugo David <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32" alt="" /></h2>
 
-[Portfolio](https://hugo-rosas-labra.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hugodavidrosaslabra) · [Versión en español](README.es.md)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Software+Engineering+student+%40+UPSRJ;Applied+AI+Engineering;RAG+%C2%B7+LLM+evaluation+%C2%B7+backend;Open+to+work%3A+internships+%26+full-time" alt="" />
+</p>
 
-I am a Software Engineering student at the Universidad Politécnica de Santa Rosa de Jáuregui (UPSRJ) in Querétaro, Mexico, currently in the 9th of 10 terms and graduating in 2027. My focus is applied AI engineering: retrieval-augmented generation, LLM evaluation and the backend systems that put these models into production.
+<p align="center">
+  <a href="https://hugo-rosas-labra.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/hugodavidrosaslabra"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Open_to_work-2ea44f?style=for-the-badge" alt="Open to work" />
+</p>
 
-**Open to work:** internships and full-time software engineering roles.
+<p align="center"><a href="README.es.md">Versión en español</a></p>
 
-## Experience
+---
 
-**Software Engineering Intern, UNAM** (January to September 2026)
-Contributed to an aerospace platform, working with Arduino, Raspberry Pi and electronic circuits.
+<img align="right" width="260" src="https://c.tenor.com/GN73MKBawZYAAAAi/busy-cute.gif" alt="" />
 
-## Featured projects
+### 👨‍💻 About me
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [DatasheetGPT](https://github.com/HugoDavidRS/datasheetgpt) | RAG over electronic component datasheets with hybrid search (BM25 and local embeddings) and answers cited by file and page. Runs on CPU at no cost. | Python |
-| [evalbench](https://github.com/HugoDavidRS/evalbench) | LLM evaluation bench: YAML test suites, metrics, statistical comparison between prompt versions, reproducible cassettes in CI and a web dashboard. | Python |
-| [stratakv](https://github.com/HugoDavidRS/stratakv) | LSM-tree key-value engine in C++20 with write-ahead log, compaction, Bloom filters and a redis-cli compatible server. | C++ |
-| [orderloop](https://github.com/HugoDavidRS/orderloop) | Order system built from three .NET 10 microservices: event-driven saga over RabbitMQ, outbox and inbox patterns, OpenTelemetry and Testcontainers. | C#, .NET |
-| [turnos-api](https://github.com/HugoDavidRS/turnos-api) | REST API for booking appointments without overlaps: PostgreSQL, JWT, Testcontainers, Docker and CI. | Java 21, Spring Boot |
+- 🎓 Software Engineering student at **UPSRJ** (Querétaro, Mexico), 9th of 10 terms, graduating in **2027**.
+- 🤖 Focused on **applied AI engineering**: retrieval-augmented generation, LLM evaluation and the backends that ship them.
+- 🛰️ Software Engineering Intern at **UNAM** (Jan to Sep 2026): aerospace platform work with Arduino, Raspberry Pi and circuits.
+- 🌎 Contributing fixes to **[Uno Platform](https://github.com/unoplatform/uno/pulls?q=is%3Apr+author%3AHugoDavidRS)**, the cross-platform .NET UI framework.
+- 💼 **Open to work**: internships and full-time roles.
+- 🗣️ Spanish (native), English (B1).
 
-### Other work
+<br clear="right" />
 
-- [loglens](https://github.com/HugoDavidRS/loglens): Python CLI that analyzes access, application, JSON Lines and CSV logs, detects incidents and produces HTML reports.
-- [Accesa](https://github.com/HugoDavidRS/accesa): browser extension (Manifest V3) that audits page accessibility against 13 WCAG 2.2 rules.
-- [npm-radar](https://github.com/HugoDavidRS/npm-radar): Angular dashboard that compares npm packages with live registry data.
-- [retrolive](https://github.com/HugoDavidRS/retrolive): real-time retrospective board over WebSockets with Node, Fastify, React and SQLite.
-- [Scientific calculator for Android](https://github.com/HugoDavidRS/Proyecto_Zarate_P2): Kotlin and Jetpack Compose app with complex numbers, matrices, graphing, statistics and unit conversion; works offline.
+### 🚀 What I'm building
 
-## Open source
+[DatasheetGPT](https://github.com/HugoDavidRS/datasheetgpt) · [evalbench](https://github.com/HugoDavidRS/evalbench) · [stratakv](https://github.com/HugoDavidRS/stratakv) · [orderloop](https://github.com/HugoDavidRS/orderloop) · [turnos-api](https://github.com/HugoDavidRS/turnos-api) · [loglens](https://github.com/HugoDavidRS/loglens) · [Accesa](https://github.com/HugoDavidRS/accesa) · [npm-radar](https://github.com/HugoDavidRS/npm-radar) · [retrolive](https://github.com/HugoDavidRS/retrolive)
 
-Contributing fixes to the composition layer of [Uno Platform](https://github.com/unoplatform/uno/pulls?q=is%3Apr+author%3AHugoDavidRS), the cross-platform .NET UI framework.
+### 🛠️ Tech stack
 
-## Technical skills
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,cs,kotlin,ts,js,angular,react,spring,dotnet,postgres,mysql,docker,githubactions,git,linux,arduino,raspberrypi&perline=10&theme=dark" alt="Python, Java, C++, C#, Kotlin, TypeScript, JavaScript, Angular, React, Spring, .NET, PostgreSQL, MySQL, Docker, GitHub Actions, Git, Linux, Arduino, Raspberry Pi" />
+</p>
 
-- **Languages:** Python, Java, C++, C#, Kotlin, TypeScript, JavaScript
-- **Frameworks:** Angular, React, Spring Boot, .NET
-- **Databases:** PostgreSQL, MySQL
-- **Tooling:** Docker, GitHub Actions, Git
+### 📊 GitHub stats
 
-## Languages
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HugoDavidRS&theme=tokyonight" alt="" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HugoDavidRS&theme=tokyonight" alt="" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=HugoDavidRS&theme=tokyonight&hide_border=true" alt="" />
+</p>
 
-Spanish (native), English (B1).
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HugoDavidRS/HugoDavidRS/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/HugoDavidRS/HugoDavidRS/output/github-snake.svg" alt="Contribution snake" />
+  </picture>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=100&section=footer" width="100%" alt="" />
